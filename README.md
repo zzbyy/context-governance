@@ -38,7 +38,7 @@ You open Claude Code
 
 ```bash
 # 1. Download and run the installer
-bash <(curl -fsSL https://raw.githubusercontent.com/YOUR-USERNAME/context-governance/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/zzbyy/context-governance/main/install.sh)
 
 # 2. Open Claude Code in your context home
 cd ~/context && claude
